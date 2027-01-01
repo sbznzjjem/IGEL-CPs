@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NODE 001</title>
+<style>
+body {
+  background: #08090c;
+  color: #d0d2d8;
+  font-family: monospace;
+  text-align: center;
+  padding: 60px 20px;
+}
+h1 {
+  font-size: 25px;
+  letter-spacing: 5px;
+  margin-top: 65px;
+}
+p {
+  color: #777d88;
+  font-size: 13px;
+  margin-top: 35px;
+}
+#qr {
+  display: inline-block;
+  background: white;
+  padding: 15px;
+  margin-top: 45px;
+}
+small {
+  display: block;
+  color: #555b65;
+  margin-top: 50px;
+}
+</style>
+</head>
+<body>
+
+<p>UNKNOWN NETWORK // 001</p>
+
+<h1>THE FIRST GATE</h1>
+
+<p>СЛЕДУЮЩИЙ УЗЕЛ НЕ НАХОДИТСЯ ЗДЕСЬ</p>
+
+<div id="qr"></div>
+
+<p>OBSERVE WHAT CANNOT BE READ</p>
+
+<small>END OF TRANSMISSION</small>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+new QRCode(document.getElementById("qr"), {
+text: "https://sbznzjiem.github.io/IGEL-CPs/second.html",
+width: 200,
+height: 200
+});
+</script>
+
+</body>
+</html>
